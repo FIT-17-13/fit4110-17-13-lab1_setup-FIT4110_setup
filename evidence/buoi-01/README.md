@@ -4,12 +4,12 @@ Thư mục này dùng để nộp minh chứng thiết lập môi trường lab.
 
 ## Sinh viên điền thông tin
 
-- Họ tên:
-- Mã sinh viên:
-- Nhóm:
-- Vai trò dự kiến trong nhóm:
-- Hệ điều hành:
-- Ghi chú:
+- Họ tên: Kiều Quang Trường
+- Mã sinh viên: 1771020696
+- Nhóm: 7
+- Vai trò dự kiến trong nhóm: Data Analyst
+- Hệ điều hành: Windows
+
 
 ## Các file minh chứng nên có
 
