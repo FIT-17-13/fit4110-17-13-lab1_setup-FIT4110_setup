@@ -38,7 +38,7 @@ Service này cần kết nối chặt chẽ với các Service sau để thu th�
 ## 8. Sơ đồ minh họa
 
 Có thể vẽ bằng Mermaid, draw.io, Ludichart hoặc ảnh chụp sơ đồ.
-
+```mermaid
 flowchart TD
     %% Tác nhân và Đầu ra
     User((Dashboard / Admin)) <-->|Query Metrics & Reports| AS[Analytics Service]
@@ -58,3 +58,4 @@ flowchart TD
     %% Chú thích luồng
     style AS fill:#f9f,stroke:#333,stroke-width:2px
     style DB fill:#00f2,stroke:#333
+```
